@@ -1,12 +1,12 @@
 <br clear="both">
 
-<h5 align="left">👋 Hi, I’m Piyush Gupta  <br>👀 Interested in ML, DL, Neural Networks, CV, AI, DSA & SQL  <br>🌱 Learning Deep Learning & Neural Nets (Pytorch)  <br>💡 Working on Image Segmentation & DL projects  <br>📫 [LinkedIn](https://www.linkedin.com/in/piyush-gupta-358800324) | 😄 Pronouns: He/Him  <br> 🧑🏼‍💻 ex Research Intern at NSUT  </h5>
+<h5 align="left">👋 Hi, I’m Piyush Gupta  <br>👀 Interested in ML, DL, Neural Networks, CV, AI, DSA & SQL  <br>🌱 Learning Deep Learning & Neural Nets (Pytorch)  <br>💡 Working on Image Segmentation & DL projects  <br>📫 <a href="https://www.linkedin.com/in/piyush-gupta-358800324">LinkedIn</a> | 😄 Pronouns: He/Him  <br> 🧑🏼‍💻 ex Research Intern at NSUT  </h5>
 
 ###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Piyush-xo-19&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Piyush-xo-19&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+  <img src="https://raw.githubusercontent.com/Piyush-xo-19/Piyush-xo-19/main/profile-summary-card-output/dracula/3-stats.svg" height="150" alt="stats graph" />
+  <img src="https://raw.githubusercontent.com/Piyush-xo-19/Piyush-xo-19/main/profile-summary-card-output/dracula/2-most-commit-language.svg" height="150" alt="languages graph" />
 </div>
 
 ###
